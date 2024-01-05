@@ -1,1 +1,0 @@
-Welcome to the Interledger.org v4 wiki. Here you can find information about site setup, technical design decisions and background to how we got to the state we are at today. As the name suggests, this is the fourth iteration of the website. It most probably won't be the last.
