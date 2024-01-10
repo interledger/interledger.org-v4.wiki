@@ -87,6 +87,15 @@
 - When layout is set to *None*, we are unable to control the visibility of the node title, so if the title is required to be rendered, we will use the Display Suite provided *Reset* layout, which exposes more fields for rendering.
     - Use the *No classes* option under Entity classes, because our custom templates do not render any programmatic classes anyway
 
+### Creating multi-value fields with Paragraphs
+
+- We use the Paragraphs module to create multi-value fields with unlimited cardinality, e.g. the FAQ field, the Gradient field (for hero banners) etc.
+- Go to `/admin/structure/paragraphs_type` to add a new paragraph type
+    - Add a title and a good description explaining what the field is for (see existing descriptions as a reference)
+- Create new fields as required and save
+- Go to the content type that needs to use this new multi-value field, at the add field interface, select Paragraph as the field type
+    - Fill in the field information, then select the specific Paragraph type that you created previously
+
 ## How does the Sessionize import work?
 
 - JSON data from Sessionize is pulled in using the Feeds module (Feeds Extensible Parsers is required to handle JSON)
