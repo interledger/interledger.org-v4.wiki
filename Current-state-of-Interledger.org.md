@@ -1,15 +1,3 @@
-## General Drupal site-building philosophy
-
-- Rather than writing a custom module, investigate if there is already a tested and maintained contrib module
-    - When installing a new module, check that it is actively maintained (issues being raised but also being fixed)
-- If a module doesn’t fit the site, remove all traces of it completely
-- Rather than configuring field markup from Drupal itself, we will utilise the Twig templating override system because this allows for the most granular level of customisation of fields
-    - Allows us to have as flat an HTML structure as possible, introducing nesting for styling purposes only when necessary
-    - Allows us to improve SEO via structured data in the markup, see:
-        - https://developers.google.com/search/docs/appearance/structured-data/article
-        - https://developers.google.com/search/docs/appearance/structured-data/faqpage
-- In production, double check the file and folder permissions: https://www.drupal.org/docs/administering-a-drupal-site/security-in-drupal/securing-file-permissions-and-ownership
-
 ## Installed contrib modules (please update this when you make changes to the site)
 
 - admin_toolbar: because the default UX for admin toolbar is not that great
