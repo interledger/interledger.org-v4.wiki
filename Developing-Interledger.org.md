@@ -25,6 +25,16 @@
 
 ## Things to look out for during site maintenance
 
+### Updating core and modules in Drupal 10
+
+- https://www.drupal.org/docs/updating-drupal/updating-modules-and-themes-using-composer
+    
+    ```bash
+    composer update "drupal/*" --with-all-dependencies
+    vendor/bin/drush updatedb
+    vendor/bin/drush cache:rebuild
+    ```
+
 ### Applying patches in Drupal 10
 
 - https://www.drupal.org/docs/develop/using-composer/manage-dependencies#patches
