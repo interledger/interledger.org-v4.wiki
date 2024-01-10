@@ -23,19 +23,7 @@
 - If the new feature requires additional capabilities beyond what the site is currently able to achieve, research if there are existing maintained contrib modules that can fulfil the requirement
 - Only write custom code as a last resort
 
-## How the Sessionize import works
-
-- JSON data from Sessionize is pulled in using the Feeds module (Feeds Extensible Parsers is required to handle JSON)
-- Configure the module at `admin/structure/feeds`
-- To set up a new feed, first create the content type that the feed will populate, e.g. if pulling from an API that provides speaker information, you might want to create a *Speaker* content type
-    - Create fields to match up with the keys provided from the JSON API
-    - The complicated bit is the mapping of fields (Feeds uses JSONPath, so you can use a tool like https://jsonpath.com/ to validate the query)
-        - If we want to map an array to a multi-value field, the query looks like `sessions[*].id`, and this value is configured in `/admin/structure/feeds/manage/FEED_NAME/sources`
-- For long fields, we are handling line breaks with the `nl2br` filter, specifically for the talk description field, this is used in the full view talk template
-- For more in-depth notes, see https://chenhuijing.com/blog/pulling-content-from-external-api-into-drupal-10
-- Reference: https://drupalsun.com/2020/02/28/drupal-8-feeds-import-external-json-api
-
-## Site building reminders (maintenance)
+## Things to look out for during site maintenance
 
 ### Applying patches in Drupal 10
 
@@ -88,3 +76,15 @@
 - An additional view mode for nodes that use view displays will be *Teaser*
 - When layout is set to *None*, we are unable to control the visibility of the node title, so if the title is required to be rendered, we will use the Display Suite provided *Reset* layout, which exposes more fields for rendering.
     - Use the *No classes* option under Entity classes, because our custom templates do not render any programmatic classes anyway
+
+## How does the Sessionize import work?
+
+- JSON data from Sessionize is pulled in using the Feeds module (Feeds Extensible Parsers is required to handle JSON)
+- Configure the module at `admin/structure/feeds`
+- To set up a new feed, first create the content type that the feed will populate, e.g. if pulling from an API that provides speaker information, you might want to create a *Speaker* content type
+    - Create fields to match up with the keys provided from the JSON API
+    - The complicated bit is the mapping of fields (Feeds uses JSONPath, so you can use a tool like https://jsonpath.com/ to validate the query)
+        - If we want to map an array to a multi-value field, the query looks like `sessions[*].id`, and this value is configured in `/admin/structure/feeds/manage/FEED_NAME/sources`
+- For long fields, we are handling line breaks with the `nl2br` filter, specifically for the talk description field, this is used in the full view talk template
+- For more in-depth notes, see https://chenhuijing.com/blog/pulling-content-from-external-api-into-drupal-10
+- Reference: https://drupalsun.com/2020/02/28/drupal-8-feeds-import-external-json-api
