@@ -29,7 +29,7 @@ If you are running macOS, you could try following the setup suggestions here: ht
 
 ## Setting up interledger.org locally
 
-*Note: you will also need a copy of the latest database dump and the latest files folder. Until we set up some jobs that can do this automatically, we'll have to [SSH into the production server]() to get this.*
+*Note: you will also need a copy of the latest database dump and the latest files folder. Until we set up some jobs that can do this automatically, we'll have to [SSH into the production server](https://github.com/interledger/interledger.org-v4/wiki/Local-setup#production-server-access-vague-on-purpose) to get this.*
 
 1. Clone repository
     
