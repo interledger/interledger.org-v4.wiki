@@ -1,3 +1,5 @@
+**Make sure you have read and understand the [General Drupal site‐building philosophy](https://github.com/interledger/interledger.org-v4/wiki/General-Drupal-site%E2%80%90building-philosophy) before actually doing any development work.**
+
 This is a Drupal 10 site. As such, your environment should be set up in a way that can run a Drupal site. The [basic system requirements](https://www.drupal.org/docs/getting-started/system-requirements/overview) for a Drupal site are:
 
 - Web server
