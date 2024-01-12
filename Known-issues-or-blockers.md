@@ -17,3 +17,7 @@
 
 - https://www.drupal.org/project/drupal/issues/3091285
 - https://tinamrak.com/blog/could-not-delete-defaultservicesyml-error-solved
+
+## Media module warning (not blocker just annoying)
+
+- https://www.drupal.org/project/drupal/issues/2965979#comment-14991459
