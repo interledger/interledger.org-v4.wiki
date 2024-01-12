@@ -29,7 +29,7 @@ If you are running macOS, you could try following the setup suggestions here: ht
 
 ## Setting up interledger.org locally
 
-*Note: you will also need a copy of the latest database dump and the latest files folder. Until we set up some jobs that can do this automatically, we'll have to SSH into the production server to get this.*
+*Note: you will also need a copy of the latest database dump and the latest files folder. Until we set up some jobs that can do this automatically, we'll have to [SSH into the production server]() to get this.*
 
 1. Clone repository
     
@@ -91,3 +91,26 @@ If you are running macOS, you could try following the setup suggestions here: ht
     
 8. Check the Status Report page for any errors (`admin/reports/status`)
     1. You will need to create a `private` folder at the same level as the `web` folder and adjust permissions accordingly
+
+## Production server access (vague on purpose)
+
+First of all, make sure you know what you're doing before proceeding. This is the production server and you could bring the website down if you mess things up.
+
+1. SSH into the AWS EC2 instance. You can find the instructions for this after logging into your AWS account. Go to EC2, then Instances, then the website instance, then Connect (in the top-right corner). The command and guidance is under the SSH client tab.
+    ```
+    ssh -i "PATH_TO_PEM_FILE" ec2-user@EC2_INSTANCE_PUBLIC_DNS
+    ```
+2. To dump the production database, navigate to the document root (if you don't know where that is, ask in the tech-team channel, if you don't have access, you probably shouldn't be accessing the production server to begin with 乁⁠(⁠ ⁠•⁠_⁠•⁠ ⁠)⁠ㄏ)
+    ```
+    ./vendor/bin/drush sql-dump > backupdb.sql
+    ```
+    ```
+    scp -i "PATH_TO_PEM_FILE" ec2-user@EC2_INSTANCE_PUBLIC_DNS:/PATH_TO_SQL_FILE /LOCAL_MACHINE_PATH
+    ```
+3. To get the asset files, zip up the files folder and download it to your local machine
+    ```
+    zip -r files.zip /PATH_TO_FILES_FOLDER
+    ```
+    ```
+    scp -i "PATH_TO_PEM_FILE" ec2-user@EC2_INSTANCE_PUBLIC_DNS:/PATH_TO_FILES_ARCHIVE /LOCAL_MACHINE_PATH
+    ```
