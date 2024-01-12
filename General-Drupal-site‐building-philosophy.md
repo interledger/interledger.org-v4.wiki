@@ -11,7 +11,7 @@
         - Do refer to the existing template files for reference if you are unsure how to proceed
         - For local development, do turn on twig development mode in `admin/config/development/settings` so you can see what templates are being used on the page
 - Always check the Status Report and resolve any errors, assess if the effort needed to resolve warnings are commensurate to the impact of resolution
-    - See [[Media module warning (not blocker just annoying)](https://www.notion.so/Media-module-warning-not-blocker-just-annoying-655ba9519dc740e4a8f68afca7566e70?pvs=21)](https://www.notion.so/Media-module-warning-not-blocker-just-annoying-655ba9519dc740e4a8f68afca7566e70?pvs=21)
+    - See [Media module warning (not blocker just annoying)](https://github.com/interledger/interledger.org-v4/wiki/Known-issues-or-blockers#media-module-warning-not-blocker-just-annoying)
 - In production, double check the file and folder permissions: https://www.drupal.org/docs/administering-a-drupal-site/security-in-drupal/securing-file-permissions-and-ownership
 
 ## What to do when a new feature is requested?
