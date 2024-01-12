@@ -1,3 +1,5 @@
+*Please update this list if you install a new module. This will help future site maintainers be less confused.*
+
 ## Contextual filters in Layout Builder
 
 - Cannot get this to work 乁⁠(⁠ ⁠•⁠_⁠•⁠ ⁠)⁠ㄏ
