@@ -9,5 +9,5 @@
     * [Known issues or blockers](https://github.com/interledger/interledger.org-v4/wiki/Known-issues-or-blockers)
     * [Random notes](https://github.com/interledger/interledger.org-v4/wiki/Random-notes)
 * One-time setup notes
-    * [Initial Drupal configuration](https://github.com/interledger/interledger.org-v4/wiki/Initial-site-development-notes)
+    * [Initial Drupal configuration](https://github.com/interledger/interledger.org-v4/wiki/Initial-Drupal-configuration)
     * [Initial AWS configuration]()
