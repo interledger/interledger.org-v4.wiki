@@ -1,3 +1,5 @@
+Again, if the site is already set up, you will not have to do this. But if you do have to set up a new AWS instance to run Drupal, maybe this can help you.
+
 Source: https://aws.amazon.com/getting-started/hands-on/deploy-drupal-with-amazon-rds
 
 1. Create RDS instance, MariaDB engine 20GB storage on general purpose SSD
