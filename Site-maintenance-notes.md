@@ -69,7 +69,7 @@
 - Go to the content type that needs to use this new multi-value field, at the add field interface, select Paragraph as the field type
     - Fill in the field information, then select the specific Paragraph type that you created previously
 
-## How does the Sessionize import for Summit data work?
+## Importing data from Sessionize
 
 - JSON data from Sessionize is pulled in using the Feeds module (Feeds Extensible Parsers is required to handle JSON)
 - Configure the module at `admin/structure/feeds`
