@@ -13,6 +13,8 @@
 - Always check the Status Report and resolve any errors, assess if the effort needed to resolve warnings are commensurate to the impact of resolution
     - See [Media module warning (not blocker just annoying)](https://github.com/interledger/interledger.org-v4/wiki/Known-issues-or-blockers#media-module-warning-not-blocker-just-annoying)
 - In production, double check the file and folder permissions: https://www.drupal.org/docs/administering-a-drupal-site/security-in-drupal/securing-file-permissions-and-ownership
+- We have chosen **not** to install Composer in our production server, so our core, module and vendor code is committed to the repository
+    - When updating core or modules, we do so locally, test to make sure nothing explodes, then commit to the repository and pull in production
 
 ## What to do when a new feature is requested?
 
