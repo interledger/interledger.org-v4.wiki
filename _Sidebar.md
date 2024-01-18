@@ -5,7 +5,7 @@
     * [General Drupal site‐building philosophy](https://github.com/interledger/interledger.org-v4/wiki/General-Drupal-site%E2%80%90building-philosophy)
     * [Setting up on your local machine](https://github.com/interledger/interledger.org-v4/wiki/Setting-up-on-your-local-machine)
     * [Site maintenance notes](https://github.com/interledger/interledger.org-v4/wiki/Site-maintenance-notes)
-    * [How does the Sessionize import work?](https://github.com/interledger/interledger.org-v4/wiki/How-does-the-Sessionize-import-work%3F)
+    * [Deployment notes](https://github.com/interledger/interledger.org-v4/wiki/Deployment-notes)
 * State of interledger.org
     * [Installed contrib modules](https://github.com/interledger/interledger.org-v4/wiki/Installed-contrib-modules)
     * [Content creation quirks](https://github.com/interledger/interledger.org-v4/wiki/Content-creation-quirks)
