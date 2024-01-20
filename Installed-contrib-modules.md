@@ -14,5 +14,6 @@
 - pathauto: to generate pretty slugs automatically
 - svg_image_field: to support SVG images
 - token: to know what template variables are available to us for use in fields
+- [twig_tweak](https://www.drupal.org/project/twig_tweak): adds useful twig filters, including the one to allow use of image styles in twig templates
 - webform: to build the "Contact us" form
 - weight: to allow non-chronological sorting of list items
