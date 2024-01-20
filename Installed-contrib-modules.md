@@ -9,7 +9,7 @@
 - [honeypot](https://www.drupal.org/project/honeypot): basic spam prevention module for the contact webform
 - [layout_builder_admin_theme](https://www.drupal.org/project/layout_builder_admin_theme): to force the Layout Builder to use the admin theme
 - [metatag](https://www.drupal.org/project/metatag): to automatically provide structured metadata, aka "meta tags", about a website, for SEO purposes
-- [paragraphs](https://www.drupal.org/project/paragraphs): to allow combining of individual fields such that each combined field can be repeated based on the cardinality specified on the wrapper (used for FAQ, social media link, hero gradient)
+- [paragraphs](https://www.drupal.org/project/paragraphs): to allow combining of individual fields such that each combined field can be repeated based on the cardinality specified on the wrapper (used for article bio, FAQ, social media link, hero gradient)
 - [pathauto](https://www.drupal.org/project/pathauto): to generate pretty slugs automatically
 - [svg_image_field](https://www.drupal.org/project/svg_image_field): to support SVG images
 - [token](https://www.drupal.org/project/token): to know what template variables are available to us for use in fields
