@@ -11,3 +11,9 @@
 - Instead of building spacing into each component themselves, a discrete spacer block was created solely for use in the Layout Builder
 - This is because there is different nesting of markup depending on whether blocks are placed in the same section or separated by different sections
 - Providing the spacer block ensures a more consistent way of handling spacing between components
+
+## Exceptionally complicated hero banner
+
+- The general idea is that the more configurable you want to make a component, the more complicated it ultimately becomes 乁⁠(⁠ ⁠•⁠_⁠•⁠ ⁠)⁠ㄏ
+- This is probably the most complicated content type we have in terms of its template, because we have chosen to allow configuration from the CMS interface
+- As such, in the template, we end up having to extract the field value from the CMS to display on the template as conditionals, for example, we display different markup if the banner type is different, or we use the field values as CSS variable values etc.
