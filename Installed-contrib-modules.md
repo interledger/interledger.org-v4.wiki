@@ -12,6 +12,7 @@
 - [metatag](https://www.drupal.org/project/metatag): to automatically provide structured metadata, aka "meta tags", about a website, for SEO purposes
 - [paragraphs](https://www.drupal.org/project/paragraphs): to allow combining of individual fields such that each combined field can be repeated based on the cardinality specified on the wrapper (used for article bio, FAQ, social media link, hero gradient)
 - [pathauto](https://www.drupal.org/project/pathauto): to generate pretty slugs automatically
+- [redirect](https://www.drupal.org/project/redirect): to redirect old URLs to new ones at the application level
 - [svg_image_field](https://www.drupal.org/project/svg_image_field): to support SVG images
 - [tamper](https://www.drupal.org/project/tamper): required for feeds_tamper to work (see above)
 - [token](https://www.drupal.org/project/token): to know what template variables are available to us for use in fields
