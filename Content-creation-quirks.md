@@ -12,6 +12,12 @@
 - This is because there is different nesting of markup depending on whether blocks are placed in the same section or separated by different sections
 - Providing the spacer block ensures a more consistent way of handling spacing between components
 
+## Existence of press logos block
+
+- Instead of creating a whole new content type and layout template just for a block of logos to be used in a single spot on a single page, it seemed more prudent to just create a custom content block
+- Note that the block uses the full HTML text format such that we can ensure the markup ends up the way we want it to
+- Styles are inline to make the block as isolated as it possibly can
+
 ## Exceptionally complicated hero banner
 
 - The general idea is that the more configurable you want to make a component, the more complicated it ultimately becomes 乁⁠(⁠ ⁠•⁠_⁠•⁠ ⁠)⁠ㄏ
