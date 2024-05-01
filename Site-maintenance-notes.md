@@ -1,3 +1,7 @@
+## Bust the cache
+
+- This site is hosted on AWS and uses Cloudfront as the CDN. When you update something on the site, you do have to invalidate the cache if you want to see the updates immediately. If you do not have access to AWS, you should ask someone who does on the #tech-team channel.
+
 ## Updating core and modules in Drupal 10
 
 - https://www.drupal.org/docs/updating-drupal/updating-modules-and-themes-using-composer
