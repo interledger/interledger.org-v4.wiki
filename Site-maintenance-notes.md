@@ -24,6 +24,7 @@
 
 ## Twig templating complications =_=
 
+- Remember that `{{ dump() }}` is your best friend
 - If your image files are managed using the Media module:
     
     ```php
