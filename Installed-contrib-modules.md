@@ -14,6 +14,7 @@
 - [pathauto](https://www.drupal.org/project/pathauto): to generate pretty slugs automatically
 - [redirect](https://www.drupal.org/project/redirect): to redirect old URLs to new ones at the application level
 - [rename_admin_paths](https://www.drupal.org/project/rename_admin_paths): to rename admin paths to something other than the default, preventing bot attacks (note that at time of install, we're using the version that supports Drupal 10, not the main version)
+- [securitytxt](https://www.drupal.org/project/securitytxt): to serve a security.txt file and to have configuration options via GUI
 - [svg_image_field](https://www.drupal.org/project/svg_image_field): to support SVG images
 - [tamper](https://www.drupal.org/project/tamper): required for feeds_tamper to work (see above)
 - [token](https://www.drupal.org/project/token): to know what template variables are available to us for use in fields
