@@ -1,4 +1,4 @@
-Podcasts are a content type in this particular implementation. When someone tells you that a new podcast episode has been published and wants you to add it to the website, here's what you need to do. As of time of writing, you is essentially [Alex](https://github.com/AlexLakatos). If [Hui Jing](https://github.com/huijing)'s backup is no longer Alex, this page will be updated.
+Podcasts are a content type in this particular implementation. When someone tells you that a new podcast episode has been published and wants you to add it to the website, here's what you need to do. As of time of writing, you essentially refers to [Alex](https://github.com/AlexLakatos). If [Hui Jing](https://github.com/huijing)'s backup is no longer Alex, this page will be updated.
 
 1. Login to the Drupal backend. We are not disclosing the URL here because we have been hit by bot spam on the login.
 2. Click on "Content" in the toolbar.
