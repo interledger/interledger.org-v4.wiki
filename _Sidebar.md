@@ -2,8 +2,10 @@
 
 * [Home](https://github.com/interledger/interledger.org-v4/wiki)
 * Recurring tasks
-    * [Adding/editing a blog post]()
+    * [Adding a new blog post](https://github.com/interledger/interledger.org-v4/wiki/Adding-a-new-blog-post)
+    * [Editing an existing blog post]()
     * [Adding a new podcast episode](https://github.com/interledger/interledger.org-v4/wiki/Adding-a-new-podcast-episode)
+    * [Updating existing site text]()
 * Local site development
     * [General Drupal site‐building philosophy](https://github.com/interledger/interledger.org-v4/wiki/General-Drupal-site%E2%80%90building-philosophy)
     * [Setting up on your local machine](https://github.com/interledger/interledger.org-v4/wiki/Setting-up-on-your-local-machine)
