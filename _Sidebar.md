@@ -1,6 +1,9 @@
 ## Table of contents
 
 * [Home](https://github.com/interledger/interledger.org-v4/wiki)
+* Recurring tasks
+    * [Adding/editing a blog post]()
+    * [Adding a new podcast episode]()
 * Local site development
     * [General Drupal site‐building philosophy](https://github.com/interledger/interledger.org-v4/wiki/General-Drupal-site%E2%80%90building-philosophy)
     * [Setting up on your local machine](https://github.com/interledger/interledger.org-v4/wiki/Setting-up-on-your-local-machine)
