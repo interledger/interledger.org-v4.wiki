@@ -3,7 +3,7 @@
 * [Home](https://github.com/interledger/interledger.org-v4/wiki)
 * Recurring tasks
     * [Adding a new blog post](https://github.com/interledger/interledger.org-v4/wiki/Adding-a-new-blog-post)
-    * [Editing an existing blog post]()
+    * [Editing an existing blog post](https://github.com/interledger/interledger.org-v4/wiki/Editing-an-existing-blog-post)
     * [Adding a new podcast episode](https://github.com/interledger/interledger.org-v4/wiki/Adding-a-new-podcast-episode)
     * [Updating existing site text]()
 * Local site development
