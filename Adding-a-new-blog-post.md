@@ -28,4 +28,4 @@ Finally, the next thing that is missing will be the summary, which is what shows
 11. For the actual content of the blog, you are strongly encouraged to paste without formatting, then adding any links in after the fact. Add in the images if necessary and make sure they have properly written alt text. Again, if you can't come up with something good, you can harass the requester, although they might not give you good alt text either. Please refer to [Writing great alt text: Emotion matters](https://jakearchibald.com/2021/great-alt-text/) for guidance.
 12. The rest of the fields are for Hui Jing to worry about when she comes back from vacation. If she died on vacation, well, there are bigger problems then eh?
 13. Hit "Save" and go to /blog to check if the new blog post looks right.
-14. If all looks good, invalidate the Cloudfront cache on AWS. This page assumes you know how to do this.
+14. If all looks good, invalidate the Cloudfront cache on AWS. This page assumes you know how to do this. If you're not a developer, please ping Hui Jing or Jason Brewer to help you out. Otherwise, you can just wait it out and the blog listing should update itself in a day?
