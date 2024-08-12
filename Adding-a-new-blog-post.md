@@ -2,7 +2,7 @@ Blog posts use the Article content type in this particular implementation. When 
 
 You will usually get a Google Doc containing the content. Sometimes, people will try to embed images into the Google Doc which is a terrible idea because you cannot download the image. You must proceed to harass the person making the request to give you the actual image files. As a responsible developer who cares about performance, please run the image through your image optimiser of choice. I always use https://tinypng.com/, but you do you.
 
-You must also make sure that the person requesting the blog post provides you with a feature image. You will most likely receive this as a 6mb monster of an image file. Please ask Madalina to help you resize the image to 800x600 if it is a photograph, or if it is an illustration, ask her to give you the SVG file in 1100x600. She also needs to give you a thumbnail image that is 350x350.
+You must also make sure that the person requesting the blog post provides you with a feature image. You will most likely receive this as a 6mb monster of an image file. Please ask our designer, Madalina, to help you resize the image to 800x600 if it is a photograph, or if it is an illustration, ask her to give you the SVG file in 1100x600. She also needs to give you a thumbnail image that is 350x350.
 
 Finally, the next thing that is missing will be the summary, which is what shows up on the blog listing. You can wing it and just copy whatever is in the body of the blog post to put in there. Or alternatively, harass the person making you do this shit.
 
