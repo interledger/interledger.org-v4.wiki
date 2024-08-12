@@ -22,7 +22,7 @@ Finally, the next thing that is missing will be the summary, which is what shows
 5. The title of the article is just the title of the blog post.
 6. For Pillar, if it is something to do with grants or grantees or ambassadors, it will be Mission (orange). If it is a press release or something related to the future, it will be Vision (purple). If it is related to technology in some way, then Teal. We haven't got any Values (pink) blog posts yet. When in doubt, harass the requester. They should have known better than to make you guess.
 7. For gradient style, ask Madalina to tell you what to pick.
-8. Upload the images Madalina gave you.
+8. Upload the images Madalina gave you. Again, make sure you have already run them through https://tinypng.com/ or your preferred image optimiser.
 9. Unless explicitly asked for, leave the byline blank, nobody cares.
 10. Fill in the summary, in whichever form you derived the words for it.
 11. For the actual content of the blog, you are strongly encouraged to paste without formatting, then adding any links in after the fact. Add in the images if necessary and make sure they have properly written alt text. Again, if you can't come up with something good, you can harass the requester, although they might not give you good alt text either. Please refer to [Writing great alt text: Emotion matters](https://jakearchibald.com/2021/great-alt-text/) for guidance.
