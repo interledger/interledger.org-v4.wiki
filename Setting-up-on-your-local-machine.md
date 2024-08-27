@@ -116,3 +116,4 @@ First of all, make sure you know what you're doing before proceeding. This is th
     ```
     scp -i "PATH_TO_PEM_FILE" ec2-user@EC2_INSTANCE_PUBLIC_DNS:/PATH_TO_FILES_ARCHIVE /LOCAL_MACHINE_PATH
     ```
+4. Please remember to remove the backup database and backup files folder from the EC2 instance once you've downloaded the files to your local machine.
