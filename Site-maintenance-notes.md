@@ -80,8 +80,9 @@
 - Configure the module at `admin/structure/feeds`
 - To set up a new feed, first create the content type that the feed will populate, e.g. if pulling from an API that provides speaker information, you might want to create a *Speaker* content type
     - Create fields to match up with the keys provided from the JSON API
-    - Remember to mark the `id` field as unique (there is a checkbox)
+    - When you first create the new feed type, under Processor settings, choose "Insert new content items" and "Update existing content items", also maybe set the owner to `feedimporter` if you feel like it
     - The complicated bit is the mapping of fields (Feeds uses JSONPath, so you can use a tool like https://jsonpath.com/ to validate the query)
+        - Remember to mark the `id` field as unique (there is a checkbox)
         - If we want to map an array to a multi-value field, the query looks like `sessions[*].id`, and this value is configured in `/admin/structure/feeds/manage/FEED_NAME/sources`
 - For long fields, we are handling line breaks with the `nl2br` filter, specifically for the talk description field, this is used in the full view talk template
 - For more in-depth notes, see https://chenhuijing.com/blog/pulling-content-from-external-api-into-drupal-10
