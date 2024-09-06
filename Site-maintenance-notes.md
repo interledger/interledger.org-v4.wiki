@@ -78,7 +78,7 @@
 
 - JSON data from Sessionize is pulled in using the Feeds module (Feeds Extensible Parsers is required to handle JSON)
 - Configure the module at `admin/structure/feeds`
-- To set up a new feed, first create the content type that the feed will populate, e.g. if pulling from an API that provides speaker information, you might want to create a *Speaker* content type
+- To set up a new feed, first create the content type that the feed will populate, e.g. if pulling from an API that provides speaker information, you might want to create a *Speaker* content type and set a path pattern for that type, if needed, before importing data
     - Create fields to match up with the keys provided from the JSON API
     - When you first create the new feed type, under Processor settings, choose "Insert new content items" and "Update existing content items", also maybe set the owner to `feedimporter` if you feel like it
     - The complicated bit is the mapping of fields (Feeds uses JSONPath, so you can use a tool like https://jsonpath.com/ to validate the query)
