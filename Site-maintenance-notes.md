@@ -1,6 +1,7 @@
 ## Bust the cache
 
 - This site is hosted on AWS and uses Cloudfront as the CDN. When you update something on the site, you do have to invalidate the cache if you want to see the updates immediately. If you do not have access to AWS, you should ask someone who does.
+- If you make breaking style changes increment the stylesheet version in the `web/themes/interledger/interledger.libraries.yml` file to ensure that browsers don't use a locally cached version of the file.
 
 ## Updating core and modules in Drupal 10
 
