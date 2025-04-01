@@ -32,3 +32,7 @@
 - The biggest issue is the problem of duplicate speakers, i.e. the same speaker has multiple speaker ids on Sessionize
     - Talks are linked to specific speaker ids, so if there are 2 of the same person, the feed import will not be able to link to the correct speaker
 - TLDR, the most straightforward solution was to make every year's speaker and talk distinct 乁⁠(⁠ ⁠•⁠_⁠•⁠ ⁠)⁠ㄏ
+
+## Styling code blocks
+
+- While inline code is styled automatically, if you want to create a code block, you need to manually add the class `codeblock` to the container element that holds the `<code>` elements.
