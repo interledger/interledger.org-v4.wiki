@@ -74,12 +74,13 @@ This is here to document how translation was set up to provide context for any f
     - This means that when navigating the urls remain intact acros languages and don't revert to pointing to node values.
 
 12. Twig File Internal Links
+
     - Make sure all Twig file internal links are specified as nodes instead of hardcoded relative URLs to keep the language selection across page navigation
     - To find the node number you can navigate to that page and click 'edit' to see what node number appears in the url bar
 
 13. Content Internal Links
 
-   - For internal links within our content (like articles, or text blocks), the links need to be relative links that point to nodes as well. E.g. `href="node/496"`. If you use absolute node links (i.e. starting with a `/`) it still links directly to the default language and doesn't respect the current language settings.
+    - For internal links within our content (like articles, or text blocks), the links need to be relative links that point to nodes as well. E.g. `href="node/496"`. If you use absolute node links (i.e. starting with a `/`) it still links directly to the default language and doesn't respect the current language settings.
 
 14. Add Interface Translations for Twig Strings
 
