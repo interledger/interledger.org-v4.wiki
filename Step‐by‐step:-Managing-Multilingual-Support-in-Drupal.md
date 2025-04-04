@@ -78,11 +78,7 @@ This is here to document how translation was set up to provide context for any f
     - Make sure all Twig file internal links are specified as nodes instead of hardcoded relative URLs to keep the language selection across page navigation
     - To find the node number you can navigate to that page and click 'edit' to see what node number appears in the url bar
 
-13. Content Internal Links
-
-    - For internal links within our content (like articles, or text blocks), the links need to be relative links that point to nodes as well. E.g. `href="node/496"`. If you use absolute node links (i.e. starting with a `/`) it still links directly to the default language and doesn't respect the current language settings.
-
-14. Add Interface Translations for Twig Strings
+13. Add Interface Translations for Twig Strings
 
     - Make sure Twig files only include date formats that support translation
     - Replace hardcoded strings in Twig files with the translation filter:
@@ -93,7 +89,7 @@ This is here to document how translation was set up to provide context for any f
     - Search for the phrase (e.g. “Join our mailing list”)
     - Add the Spanish translation and click Save
 
-15. Translate Dates
+14. Translate Dates
 
     - Go to: Configuration → Regional and language → Date and time formats
     - Ensure that date formats (e.g. for articles) are translated appropriately for Spanish.
