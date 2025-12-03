@@ -1,7 +1,48 @@
 ## Bust the cache
 
-- This site is hosted on AWS and uses Cloudfront as the CDN. When you update something on the site, you do have to invalidate the cache if you want to see the updates immediately. If you do not have access to AWS, you should ask someone who does.
-- If you make breaking style changes increment the stylesheet version in the `web/themes/interledger/interledger.libraries.yml` file to ensure that browsers don't use a locally cached version of the file.
+The site is hosted on GCP and uses Cloud CDN for caching. There are multiple cache layers to consider:
+
+### Drupal Cache
+
+Always clear Drupal's cache after making changes to configuration, templates, or code:
+
+```bash
+# SSH to the VM
+ssh deployer@34.23.109.31
+
+# Clear production cache
+~/production-drush.sh cr
+
+# Clear staging cache
+~/staging-drush.sh cr
+```
+
+### Cloud CDN Cache
+
+For immediate cache invalidation:
+
+```bash
+# Invalidate specific paths
+gcloud compute url-maps invalidate-cdn-cache interledger-org \
+  --path "/path/to/page" \
+  --async
+
+# Invalidate all /developers content
+gcloud compute url-maps invalidate-cdn-cache interledger-org \
+  --path "/developers/*" \
+  --async
+
+# Check invalidation status
+gcloud compute operations list \
+  --filter="operationType:compute.urlMaps.invalidateCache" \
+  --limit=5
+```
+
+### Browser Cache
+
+If you make breaking style changes:
+- Increment the stylesheet version in `web/themes/interledger/interledger.libraries.yml` to force browsers to reload CSS/JS files
+- Users may need to hard refresh (Ctrl+Shift+R) to see changes
 
 ## Updating core and modules in Drupal 10
 
