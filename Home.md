@@ -21,3 +21,11 @@ This wiki focuses on **content creation and site building**. For infrastructure,
 - **[Infrastructure Guide](https://github.com/interledger/interledger.org-v4/blob/main/ci/deploy/README.md)**: Detailed GCP infrastructure architecture and operations
 - **[Local Development Guide](https://github.com/interledger/interledger.org-v4/blob/main/local/README.md)**: Setting up Docker-based local environment
 - **[Copilot Instructions](https://github.com/interledger/interledger.org-v4/blob/main/.github/copilot-instructions.md)**: Complete infrastructure reference for AI assistance
+
+## External resources
+
+### Developer portal
+The developer portal is maintained [in its own repository](https://github.com/interledger/interledger.org-developers). The HTTP gateway is configured to proxy this content whenever users make a request to the `/developers` path.
+
+### Open Payments documentation
+The open payments documentation contents is [maintained in its own repository](https://github.com/interledger/open-payments). When opened then the user will be directed there.
