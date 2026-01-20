@@ -26,3 +26,4 @@
     * [Initial Drupal configuration](https://github.com/interledger/interledger.org-v4/wiki/Initial-Drupal-configuration)
 * Managing Multilingual Support
     * [Set up](https://github.com/interledger/interledger.org-v4/wiki/Step%E2%80%90by%E2%80%90step:-Managing-Multilingual-Support-in-Drupal)
+    * [Translating content](https://github.com/interledger/interledger.org-v4/wiki/Translating-content)
