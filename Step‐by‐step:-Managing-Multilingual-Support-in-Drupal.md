@@ -94,7 +94,3 @@ This is here to document how translation was set up to provide context for any f
     - Go to: Configuration → Regional and language → Date and time formats
     - Ensure that date formats (e.g. for articles) are translated appropriately for Spanish.
 
-## Translating content
-
-* When translating a piece of content, add in the language abbreviation to that content title. This applies for all content except for pages and articles that use the content title directly, in which case translate the entire title. For example `Text block - Intro` should have the name `Text block - ES intro` for a Spanish translation. This is to make it easier to identify which content item is for which language.
-
