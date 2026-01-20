@@ -21,3 +21,58 @@
 * Views
 
 Note: The current decision is not to translate data-umami-event attributes. So they remain the same across EN and ES pages.
+
+## Handling URL aliases
+
+### Language-neutral URL aliases (English-only content)
+
+If a piece of content exists **only in English**, its URL alias **must be set as language-neutral**.
+
+Why this matters:
+
+* A language-neutral alias allows Drupal to correctly prefix the URL when viewed in another language.
+* For example:
+    * Alias set as language-neutral:
+    /about-us → /es/about-us
+    * Alias set as English-only:
+    /about-us → /es/node/125 ❌
+
+The second case breaks expectations and often causes navigation issues.
+
+**Navigation example:**
+
+If you view a Summit page that exists only in English and then switch to Spanish:
+
+* With a language-neutral alias, the URL becomes /es/summit/... and Drupal can resolve the correct Summit navigation.
+* With an English-only alias, Drupal falls back to /es/node/..., which can cause the page to display the Foundation menu instead of the Summit menu.
+
+In short: language-neutral aliases preserve correct URL structure and navigation behaviour across languages.
+
+### When to use language-specific URL aliases
+
+You should **use language-specific aliases only when the translated content is ready and published**.
+
+Typical case:
+
+* English page: /about-us
+* Spanish translation: /sobre-nosotros
+
+In this situation:
+
+* The English alias is set to English
+* The Spanish alias is set to Spanish
+* Drupal will automatically handle language switching correctly
+
+### When English and Spanish content are published together
+
+If English and Spanish versions are created and published at the same time, we can:
+
+* Create language-specific aliases from the start
+* Skip the language-neutral phase entirely
+* Avoid the need for redirects later
+
+This is the cleanest scenario, but it’s not always possible in practice.
+
+### Pathauto updates
+
+When to change links to have a specific language and how we handle the redirects from /es/path to /es/spanish-name-path
