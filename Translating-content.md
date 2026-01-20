@@ -55,13 +55,16 @@ You should **use language-specific aliases only when the translated content is r
 Typical case:
 
 * English page: /about-us
-* Spanish translation: /sobre-nosotros
+* Spanish translation: /es/sobre-nosotros
 
 In this situation:
 
 * The English alias is set to English
 * The Spanish alias is set to Spanish
 * Drupal will automatically handle language switching correctly
+
+Note: When updating a Spanish URL, it creates the URL based on the title, so the link will also be Spanish (e.g. /es/sobre-nosotros
+). This means the /es/about-us link will now be broken, so we also need to add a redirect to protect any traffic from that link. 
 
 ### When English and Spanish content are published together
 
