@@ -24,4 +24,5 @@
     * [Random notes](https://github.com/interledger/interledger.org-v4/wiki/Random-notes)
 * One-time setup notes
     * [Initial Drupal configuration](https://github.com/interledger/interledger.org-v4/wiki/Initial-Drupal-configuration)
-* [Managing Multilingual Support](https://github.com/interledger/interledger.org-v4/wiki/Step%E2%80%90by%E2%80%90step:-Managing-Multilingual-Support-in-Drupal)
+* Managing Multilingual Support
+    * [Set up](https://github.com/interledger/interledger.org-v4/wiki/Step%E2%80%90by%E2%80%90step:-Managing-Multilingual-Support-in-Drupal)
