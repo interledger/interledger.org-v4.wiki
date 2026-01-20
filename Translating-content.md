@@ -64,7 +64,7 @@ In this situation:
 * Drupal will automatically handle language switching correctly
 
 Note: When updating a Spanish URL, it creates the URL based on the title, so the link will also be Spanish (e.g. /es/sobre-nosotros
-). This means the /es/about-us link will now be broken, so we also need to add a redirect to protect any traffic from that link. 
+). This means the /es/about-us link will now be broken, so we also need to add a redirect to protect any traffic to that link. 
 
 ### When English and Spanish content are published together
 
@@ -78,4 +78,4 @@ This is the cleanest scenario, but it’s not always possible in practice.
 
 ### Pathauto updates
 
-When to change links to have a specific language and how we handle the redirects from /es/path to /es/spanish-name-path
+Pathauto now automatically creates a URL alias on a per language basis. So for all summit and foundation pages, the automated URL alias feature should work best. However, for hackathon pages, or any pages with specific nested URL structures, this would need to be handled manually. 
