@@ -48,7 +48,7 @@ If you view a Summit page that exists only in English and then switch to Spanish
 
 In short: language-neutral aliases preserve correct URL structure and navigation behaviour across languages.
 
-### When to use language-specific URL aliases
+### When to use language-specific URL aliases (when Spanish content is added later)
 
 You should **use language-specific aliases only when the translated content is ready and published**.
 
