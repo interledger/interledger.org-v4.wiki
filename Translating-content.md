@@ -19,3 +19,5 @@
 * Taxonomy terms
 * Custom blocks
 * Views
+
+Note: The current decision is not to translate data-umami-event attributes. So they remain the same across EN and ES pages.
