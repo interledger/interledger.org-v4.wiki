@@ -102,6 +102,14 @@ cd ci
 make backup ENV=production RUN=pre-deploy-$(date +%Y%m%d-%H%M%S)
 ```
 
+### Scheduled Production Backups
+
+Production is backed up daily at 03:00 UTC via GitHub Actions:
+- Workflow: [daily-production-backup.yml](https://github.com/interledger/interledger.org-v4/blob/main/.github/workflows/daily-production-backup.yml)
+- Run ID format: `YYYYMMDD` (UTC)
+
+For on-demand or staging backups, use the [backup.yml workflow](https://github.com/interledger/interledger.org-v4/blob/main/.github/workflows/backup.yml) or the Makefile commands above.
+
 See [Backup and Restore documentation](https://github.com/interledger/interledger.org-v4/blob/main/ci/README.md#backup-and-restore-system) for more details.
 
 ### Promoting Staging to Production
